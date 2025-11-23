@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookStore - Online Book Library & Store</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+  <!-- Double Header -->
+  <header>
+    <div class="top-header">
+      <div class="logo"><a href="#home">📚 BookStore</a></div>
+      <form id="search-form" class="search-form">
+        <input type="text" id="search-input" placeholder="Search books, authors, categories..." />
+        <button type="submit">🔍 Search</button>
+      </form>
+      <div class="header-actions">
+        <div class="login-btn"><a href="#login">Login</a></div>
+        <div class="cart-btn"><a href="#cart">🛒 Cart</a></div>
+      </div>
+    </div>
+    <nav class="bottom-header" id="bottom-header">
+      <ul class="navbar">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#featured" class="nav-link">Featured</a></li>
+        <li><a href="#arrivals" class="nav-link">New Arrivals</a></li>
+        <li><a href="#deals" class="nav-link">Deals</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#blogs" class="nav-link">Blogs</a></li>
+        <li><a href="#library" class="nav-link">My Library</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Home Section with Book Shelf Slider -->
+    <section id="home" class="home-section">
+      <div class="section-header">
+        <h2>Welcome to BookStore</h2>
+        <p>Discover your next favorite book</p>
+      </div>
+      <div class="swiper home-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="book-card">
+              <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=80" alt="The Great Gatsby"/>
+              <h3>The Great Gatsby</h3>
+              <p>by F. Scott Fitzgerald</p>
+              <p class="price">$12.99</p>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="book-card">
+              <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=400&q=80" alt="1984"/>
+              <h3>1984</h3>
+              <p>by George Orwell</p>
+              <p class="price">$15.50</p>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="book-card">
+              <img src="https://images.unsplash.com/photo-1526045612212-70caf35c14df?auto=format&fit=crop&w=400&q=80" alt="To Kill a Mockingbird"/>
+              <h3>To Kill a Mockingbird</h3>
+              <p>by Harper Lee</p>
+              <p class="price">$9.99</p>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="book-card">
+              <img src="https://images.unsplash.com/photo-1507744928201-d5247a2d8b74?auto=format&fit=crop&w=400&q=80" alt="The Hobbit" />
+              <h3>The Hobbit</h3>
+              <p>by J.R.R. Tolkien</p>
+              <p class="price">$14.55</p>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="book-card">
+              <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=400&q=80" alt="The Catcher in the Rye" />
+              <h3>The Catcher in the Rye</h3>
+              <p>by J.D. Salinger</p>
+              <p class="price">$11.25</p>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="book-card">
+              <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=80" alt="Pride and Prejudice" />
+              <h3>Pride and Prejudice</h3>
+              <p>by Jane Austen</p>
+              <p class="price">$10.99</p>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </section>
+
+    <!-- Icons Section -->
+    <section class="icons-section">
+      <div class="icons-container">
+        <div class="icon-box">
+          <div class="icon">🚚</div>
+          <h3>Free Shipping</h3>
+          <p>On orders over $50</p>
+        </div>
+        <div class="icon-box">
+          <div class="icon">🔒</div>
+          <h3>Secure Payment</h3>
+          <p>100% secure transactions</p>
+        </div>
+        <div class="icon-box">
+          <div class="icon">↩️</div>
+          <h3>Easy Returns</h3>
+          <p>30-day return policy</p>
+        </div>
+        <div class="icon-box">
+          <div class="icon">💬</div>
+          <h3>24/7 Support</h3>
+          <p>Dedicated support team</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Books Section -->
+    <section id="featured" class="featured-section">
+      <div class="section-header">
+        <h2>Featured Books</h2>
+        <p>Handpicked selections for you</p>
+      </div>
+      <div class="swiper featured-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="featured-card">
+              <img src="https://images.unsplash.com/photo-1509027578526-4edc869cf7f8?auto=format&fit=crop&w=400&q=80" alt="Pride and Prejudice" />
+              <div class="card-content">
+                <h3>Pride and Prejudice</h3>
+                <p>by Jane Austen</p>
+                <p class="price">$10.99</p>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="featured-card">
+              <img src="https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=400&q=80" alt="Moby Dick" />
+              <div class="card-content">
+                <h3>Moby Dick</h3>
+                <p>by Herman Melville</p>
+                <p class="price">$13.99</p>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="featured-card">
+              <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=400&q=80" alt="The Alchemist" />
+              <div class="card-content">
+                <h3>The Alchemist</h3>
+                <p>by Paulo Coelho</p>
+                <p class="price">$11.99</p>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="featured-card">
+              <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=400&q=80" alt="The Lord of the Rings" />
+              <div class="card-content">
+                <h3>The Lord of the Rings</h3>
+                <p>by J.R.R. Tolkien</p>
+                <p class="price">$16.99</p>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="featured-card">
+              <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=400&q=80" alt="Harry Potter" />
+              <div class="card-content">
+                <h3>Harry Potter</h3>
+                <p>by J.K. Rowling</p>
+                <p class="price">$14.99</p>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section with Parallax -->
+    <section class="newsletter-section" id="newsletter">
+      <div class="newsletter-overlay"></div>
+      <div class="newsletter-content">
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Get the latest book recommendations and exclusive deals</p>
+        <form id="newsletter-form">
+          <input type="email" placeholder="Enter your email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section id="arrivals" class="arrivals-section">
+      <div class="section-header">
+        <h2>New Arrivals</h2>
+        <p>Fresh books just arrived</p>
+      </div>
+      <div class="swiper arrivals-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="arrival-card">
+              <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=80" alt="New Book 1" />
+              <div class="card-content">
+                <span class="badge">NEW</span>
+                <h3>The Midnight Library</h3>
+                <p>by Matt Haig</p>
+                <p class="price">$12.99</p>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="arrival-card">
+              <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=400&q=80" alt="New Book 2" />
+              <div class="card-content">
+                <span class="badge">NEW</span>
+                <h3>Project Hail Mary</h3>
+                <p>by Andy Weir</p>
+                <p class="price">$15.99</p>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="arrival-card">
+              <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=400&q=80" alt="New Book 3" />
+              <div class="card-content">
+                <span class="badge">NEW</span>
+                <h3>The Seven Husbands</h3>
+                <p>by Taylor Jenkins Reid</p>
+                <p class="price">$13.99</p>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="arrival-card">
+              <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=400&q=80" alt="New Book 4" />
+              <div class="card-content">
+                <span class="badge">NEW</span>
+                <h3>Klara and the Sun</h3>
+                <p>by Kazuo Ishiguro</p>
+                <p class="price">$14.99</p>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </section>
+
+    <!-- Deals Section -->
+    <section id="deals" class="deals-section">
+      <div class="section-header">
+        <h2>Special Deals</h2>
+        <p>Limited time offers</p>
+      </div>
+      <div class="deals-container">
+        <div class="deal-card">
+          <div class="deal-image">
+            <img src="https://images.unsplash.com/photo-1509027578526-4edc869cf7f8?auto=format&fit=crop&w=400&q=80" alt="Deal 1" />
+            <span class="discount-badge">-30%</span>
+          </div>
+          <div class="deal-content">
+            <h3>Classic Collection</h3>
+            <p class="old-price">$29.99</p>
+            <p class="new-price">$20.99</p>
+            <button class="btn-add">Buy Now</button>
+          </div>
+        </div>
+        <div class="deal-card">
+          <div class="deal-image">
+            <img src="https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=400&q=80" alt="Deal 2" />
+            <span class="discount-badge">-25%</span>
+          </div>
+          <div class="deal-content">
+            <h3>Best Sellers Pack</h3>
+            <p class="old-price">$39.99</p>
+            <p class="new-price">$29.99</p>
+            <button class="btn-add">Buy Now</button>
+          </div>
+        </div>
+        <div class="deal-card">
+          <div class="deal-image">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=80" alt="Deal 3" />
+            <span class="discount-badge">-40%</span>
+          </div>
+          <div class="deal-content">
+            <h3>Romance Bundle</h3>
+            <p class="old-price">$34.99</p>
+            <p class="new-price">$20.99</p>
+            <button class="btn-add">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="section-header">
+        <h2>Customer Reviews</h2>
+        <p>What our readers say</p>
+      </div>
+      <div class="swiper testimonials-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">"Amazing collection of books! The quality is excellent and delivery was super fast. Highly recommended!"</p>
+              <div class="testimonial-author">
+                <img src="https://i.pravatar.cc/150?img=1" alt="Customer" />
+                <div>
+                  <h4>Sarah Johnson</h4>
+                  <p>Verified Buyer</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">"Best online bookstore I've ever used. Great prices and the customer service is outstanding!"</p>
+              <div class="testimonial-author">
+                <img src="https://i.pravatar.cc/150?img=12" alt="Customer" />
+                <div>
+                  <h4>Michael Chen</h4>
+                  <p>Verified Buyer</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">"Love the variety of books available. Found some rare gems here that I couldn't find elsewhere!"</p>
+              <div class="testimonial-author">
+                <img src="https://i.pravatar.cc/150?img=47" alt="Customer" />
+                <div>
+                  <h4>Emily Davis</h4>
+                  <p>Verified Buyer</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="testimonial-text">"The website is easy to navigate and the book recommendations are spot on. Will definitely shop again!"</p>
+              <div class="testimonial-author">
+                <img src="https://i.pravatar.cc/150?img=33" alt="Customer" />
+                <div>
+                  <h4>David Wilson</h4>
+                  <p>Verified Buyer</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </section>
+
+    <!-- Blogs/News Section -->
+    <section id="blogs" class="blogs-section">
+      <div class="section-header">
+        <h2>Latest News & Blogs</h2>
+        <p>Stay updated with book news</p>
+      </div>
+      <div class="swiper blogs-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="blog-card">
+              <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80" alt="Blog 1" />
+              <div class="blog-content">
+                <span class="blog-date">March 15, 2024</span>
+                <h3>Top 10 Must-Read Books of 2024</h3>
+                <p>Discover the most anticipated books of the year that are making waves in the literary world...</p>
+                <a href="#" class="read-more">Read More →</a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="blog-card">
+              <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" alt="Blog 2" />
+              <div class="blog-content">
+                <span class="blog-date">March 10, 2024</span>
+                <h3>How to Build Your Personal Library</h3>
+                <p>Tips and tricks for creating a personal book collection that reflects your interests and passions...</p>
+                <a href="#" class="read-more">Read More →</a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="blog-card">
+              <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="Blog 3" />
+              <div class="blog-content">
+                <span class="blog-date">March 5, 2024</span>
+                <h3>Author Spotlight: Rising Stars</h3>
+                <p>Meet the new authors who are reshaping the literary landscape with their innovative storytelling...</p>
+                <a href="#" class="read-more">Read More →</a>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="blog-card">
+              <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80" alt="Blog 4" />
+              <div class="blog-content">
+                <span class="blog-date">February 28, 2024</span>
+                <h3>Reading Habits That Change Lives</h3>
+                <p>Explore how developing consistent reading habits can transform your perspective and knowledge...</p>
+                <a href="#" class="read-more">Read More →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </section>
+
+    <!-- My Library Section (Book Management) -->
+    <section id="library" class="library-section">
+      <div class="section-header">
+        <h2>My Personal Library</h2>
+        <p>Manage your book collection</p>
+      </div>
+      <div class="library-controls">
+        <div class="search-library">
+          <input type="text" id="library-search" placeholder="Search your library..." />
+        </div>
+        <div class="filter-library">
+          <select id="category-filter">
+            <option value="all">All Categories</option>
+            <option value="fiction">Fiction</option>
+            <option value="non-fiction">Non-Fiction</option>
+            <option value="science-fiction">Science Fiction</option>
+            <option value="biography">Biography</option>
+            <option value="romance">Romance</option>
+            <option value="mystery">Mystery</option>
+          </select>
+        </div>
+        <button class="btn-add-book" id="add-book-btn">+ Add Book</button>
+      </div>
+      <div class="library-stats">
+        <div class="stat-card">
+          <h3 id="total-books">0</h3>
+          <p>Total Books</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="borrowed-books">0</h3>
+          <p>Borrowed</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="available-books">0</h3>
+          <p>Available</p>
+        </div>
+      </div>
+      <div class="library-grid" id="library-grid">
+        <!-- Books will be dynamically added here -->
+      </div>
+      <div class="borrowing-history">
+        <h3>Borrowing History</h3>
+        <div class="history-list" id="history-list">
+          <!-- History items will be dynamically added here -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>About BookStore</h3>
+        <p>Your one-stop destination for books. We offer a wide selection of books across all genres with the best prices and service.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#arrivals">New Arrivals</a></li>
+          <li><a href="#deals">Deals</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="#library?cat=fiction">Fiction</a></li>
+          <li><a href="#library?cat=non-fiction">Non-Fiction</a></li>
+          <li><a href="#library?cat=science-fiction">Science Fiction</a></li>
+          <li><a href="#library?cat=biography">Biography</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p>📧 info@bookstore.com</p>
+        <p>📞 +1 (555) 123-4567</p>
+        <div class="social-links">
+          <a href="#">📘</a>
+          <a href="#">📷</a>
+          <a href="#">🐦</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 BookStore. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Add Book Modal -->
+  <div id="add-book-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2>Add Book to Library</h2>
+      <form id="add-book-form">
+        <input type="text" id="book-title" placeholder="Book Title" required />
+        <input type="text" id="book-author" placeholder="Author Name" required />
+        <select id="book-category" required>
+          <option value="">Select Category</option>
+          <option value="fiction">Fiction</option>
+          <option value="non-fiction">Non-Fiction</option>
+          <option value="science-fiction">Science Fiction</option>
+          <option value="biography">Biography</option>
+          <option value="romance">Romance</option>
+          <option value="mystery">Mystery</option>
+        </select>
+        <input type="text" id="book-isbn" placeholder="ISBN (optional)" />
+        <button type="submit">Add Book</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
